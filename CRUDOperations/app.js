@@ -20,7 +20,7 @@ const server = http.createServer((req, res) => {
 
 
 
-  // 1) POST /user  -> إضافة يوزر
+  // 1) POST /user 
     if (url === "/user" && method === "POST") {
         let body = "";
 
@@ -130,4 +130,4 @@ server.listen(3000, () => {
 });
 
 // link Postman :
-// https://abdualrhmannkh147-3771964.postman.co/workspace/Abdualrhman-Nasef-Khalil's-Work~7041643e-a2a0-48f3-8a95-75e591dac939/collection/56166216-fcfbb8aa-ec4e-4307-ac5b-a709c5a9a4a2?action=share&source=copy-link&creator=56166216
+// https://www.postman.com/abdualrhmannkh147-3771964/workspace/assignments/collection/56166216-2f1b7d5d-7f28-4a77-8450-76ffe316ae9f?action=share&creator=56166216
